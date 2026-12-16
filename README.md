@@ -13,7 +13,7 @@ Windows 10 (2004 이상), Windows 11 x64
 
 ## 기능
 
-- **Peeker**: 탐색기에서 파일 선택 후 Space → 미리보기, Esc나 Space로 닫기, ← →로 이전/다음 파일 (이미지, 엑셀/CSV, 텍스트·코드, Markdown·Mermaid, 소리, 동영상, PDF, 압축 파일 목록)
+- **Peeker**: 탐색기에서 파일 선택 후 Space → 미리보기, Esc나 Space로 닫기, ← →로 이전/다음 파일 (이미지(SVG·PSD 포함), 엑셀/CSV, 텍스트·코드, Markdown·Mermaid, 소리, 동영상, PDF, 압축 파일·ISO 목록)
 - **스크린 캡처**: Print Screen 영역/창, Ctrl+Print Screen 전체 화면, Ctrl+Shift+Print Screen 스크롤 캡처
 - **화면 녹화**: F8 영역/창, Ctrl+F8 전체 화면 — MP4(PC 소리·마이크) 또는 GIF
 - **Zipper (압축 · 풀기)**: zip, 7z(AES-256 암호), tar, tar.gz, tar.bz2, tar.xz (RAR은 지원하지 않음)
