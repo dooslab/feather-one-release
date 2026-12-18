@@ -19,7 +19,7 @@ Windows 10 (2004 이상), Windows 11 x64
 - **화면 녹화**: F8 영역/창, Ctrl+F8 전체 화면 — MP4(PC 소리·마이크) 또는 GIF
 - **Zipper (압축 · 풀기)**: zip, 7z(AES-256 암호), tar, tar.gz, tar.bz2, tar.xz (RAR은 지원하지 않음)
 - **PDF 뷰어**
-- **탐색기 우클릭 → Feather One ▸**: 압축하기..., 압축풀기..., 여기에 ZIP 파일로 압축, Peeker로 보기
+- **탐색기 우클릭 → Feather One ▸**: 압축하기..., 압축풀기..., 여기에 ZIP 파일로 압축, Peeker로 보기 (여러 파일을 고르면 창 하나에서 ← → 로 넘겨 보기)
 - **Windows 통합 · 확장자 연결**: 형식별로 Feather One을 기본 앱 후보로 올려, 더블클릭하면 Peeker나 Zipper로 열 수 있습니다
 
 단축키는 설정에서 바꿀 수 있습니다.
