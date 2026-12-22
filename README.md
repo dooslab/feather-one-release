@@ -13,7 +13,7 @@ Windows 10 (2004 이상), Windows 11 x64
 
 ## 기능
 
-- **Peeker**: 탐색기에서 파일 선택 후 Space → 미리보기, Esc나 Space로 닫기, ← →로 이전/다음 파일 (이미지(SVG·PSD 포함), 엑셀/CSV, 텍스트·코드, Markdown·Mermaid, 소리, 동영상, PDF, 압축 파일·ISO 목록, 안드로이드 앱(APK) 정보, 파워포인트(PPTX) 슬라이드)
+- **Peeker**: 탐색기에서 파일 선택 후 Space → 미리보기, Esc나 Space로 닫기, ← →로 이전/다음 파일 (이미지(SVG·PSD 포함), 엑셀/CSV, 텍스트·코드, Markdown·Mermaid, 소리, 동영상, PDF, 압축 파일·ISO 목록, 안드로이드 앱(APK) 정보, Word(DOCX) 문서, 파워포인트(PPTX) 슬라이드)
 - **스크린 캡처**: Print Screen 영역/창, Ctrl+Print Screen 전체 화면, Ctrl+Shift+Print Screen 스크롤 캡처
 - **그림 편집**: 캡처한 그림이나 Peeker로 연 그림에서 E → 선·화살표·네모·동그라미·글자를 넣고, Ctrl+V로 글이나 이미지도 붙여넣기 → Ctrl+C로 복사, Ctrl+S로 저장
 - **화면 녹화**: F8 영역/창, Ctrl+F8 전체 화면 — MP4(PC 소리·마이크) 또는 GIF
@@ -29,6 +29,12 @@ Windows 10 (2004 이상), Windows 11 x64
 개발: **DOOSOLUTION**
 
 > 아직 코드 서명이 되어 있지 않아 처음 실행할 때 Windows SmartScreen 경고가 나올 수 있습니다. "추가 정보 → 실행"을 누르세요.
+
+## 개인정보
+
+- 새 버전 확인: 하루 한 번 GitHub에서 최신 버전 정보를 받습니다 (설정에서 끌 수 있음).
+- 오류 정보: 오류로 꺼지면 다음 실행 때 보낼지 묻고, 동의한 경우에만 (또는 "묻지 않고 보내기"를 켠 경우) 앱 · Windows 버전, 그래픽 카드와 드라이버, 오류가 난 위치를 보냅니다. 보던 파일의 내용 · 이름, 사용자 이름은 보내지 않으며, 받는 서버(Cloudflare)는 IP 주소를 저장하지 않습니다.
+- 그 밖에는 아무것도 보내지 않습니다. 캡처한 그림과 녹화 영상은 이 PC에만 저장됩니다.
 
 ## 오픈소스 구성 요소
 
